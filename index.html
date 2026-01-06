@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style> 
+     body {
+        font-family: 'Courier New', Courier, monospace;
+        background-color: rgb(200, 240, 200);
+        padding: 40px;
+        max-width: 400px;
+        margin: auto;
+        border: 3px solid #2e7d32;
+        border-radius: 20px;
+        box-shadow: 0 0 10px rgba(46, 125, 50, 0.3);
+     }
+
+     h2 {
+        text-align: center;
+        color: #1b5e20;
+     }
+
+     input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #4caf50;
+        border-radius: 5px;
+        font-size: 16px;
+        background-color: #81c784;
+        color: white;
+     }
+
+     button {
+        width: 100%;
+        padding: 10px;
+        background-color: #2e7d32;
+        color: white;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+     }
+
+     button:hover { 
+        background-color: #388e3c;
+     }
+
+     p {
+        font-size: 16px;
+        margin-top: 10px;
+        color: #1b5e20;
+        font-weight: bold;
+     }
+
+     #average, #result {
+        font-weight: bold;
+        color: #004d40; 
+     }
+    </style>
+</head>
+<body>
+    <h2>SIMPLE AVERAGE CALCULATOR</h2>
+
+    <p> Score 1:</p>
+    <input id="score1" type="text">
+
+    <p>Score 2:</p>
+    <input id="score2" type="text">
+
+    <button py-click="compute_average">COMPUTE</button>
+
+    <p>Average: <span id="average"></span></p>
+    <p> Passed? <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
